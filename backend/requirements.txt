@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+databases
+aiomysql
+python-multipart
+pydantic
+python-dotenv
+pymysql
